@@ -34,3 +34,6 @@ frontend/
 Next.js App Router สร้าง route จากโฟลเดอร์ใน `src/app` จึงไม่ต้องมี `index.html`, `main.tsx`, `server.ts` หรือ `build.ts` แบบ frontend เดิม
 
 ข้อมูลลูกค้าใน `src/app/dashboard/page.tsx` ยังเป็นข้อมูลสมมติและยังไม่ได้เชื่อม Backend
+
+
+test

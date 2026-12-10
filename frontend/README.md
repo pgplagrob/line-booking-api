@@ -1,5 +1,4 @@
-
-# Admin Dashboard Frontend
+Admin Dashboard Frontend
 
 หน้า Admin สำหรับดูภาพรวมคิว พัฒนาด้วย Next.js App Router, React, TypeScript, shadcn/ui และ Tailwind CSS โดยใช้ Bun เป็น package manager และตัวรันคำสั่ง
 
